@@ -1,0 +1,12 @@
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Caches de Python y Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Archivos de SO o IDEs
+.vscode/
+.DS_Store
